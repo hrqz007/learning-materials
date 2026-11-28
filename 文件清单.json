@@ -1,6 +1,6 @@
 {
-  "original_file_count": 1097,
-  "original_total_bytes": 533550757,
+  "original_file_count": 1104,
+  "original_total_bytes": 539197345,
   "snapshot_date_utc": "2026-10-06",
   "snapshot_cutoff_utc": "2026-10-06T12:35:30Z",
   "files": [
@@ -6585,6 +6585,48 @@
       "target_path": "肿瘤新抗原与StableNeoRank/专题图解/肿瘤新抗原与StableNeoRank全景图.png",
       "size_bytes": 1858626,
       "sha256": "a64848a1fcfda290822be0fc23fdeb2fcde4f42cc147aa441125f106e0806d8d"
+    },
+    {
+      "source_path": "QKV_Transformer_Zero_to_Training.pdf",
+      "target_path": "大语言模型零基础课/第08讲/QKV_Transformer_Zero_to_Training.pdf",
+      "size_bytes": 993697,
+      "sha256": "9d898241a115175024e4f3698fc68518a3b609af3534194a3d9cf7ca1e524476"
+    },
+    {
+      "source_path": "Transformer_00_Course_Outline.pdf",
+      "target_path": "Transformer从零基础到科研理解/课程总纲/Transformer_00_Course_Outline.pdf",
+      "size_bytes": 646815,
+      "sha256": "44325bfeeff9d5c3973625aa27d5a7d836b6c7b42cc8bb168796b5a29dfe2c83"
+    },
+    {
+      "source_path": "Transformer_01_What_Is_Transformer.pdf",
+      "target_path": "Transformer从零基础到科研理解/第01讲/Transformer_01_What_Is_Transformer.pdf",
+      "size_bytes": 1013166,
+      "sha256": "2a8bd0010de2838edf8116a5a1be7cb003cda41523412bb1a47fbe95e85379dd"
+    },
+    {
+      "source_path": "Transformer_02_Supplement_Byte_BPE.pdf",
+      "target_path": "Transformer从零基础到科研理解/第02讲/Transformer_02_Supplement_Byte_BPE.pdf",
+      "size_bytes": 677382,
+      "sha256": "122f7ec6c2b4e75a2c205aa7310b47a79876a29b26738aeb09dac474c689f3fd"
+    },
+    {
+      "source_path": "Transformer_02_Token_and_Tokenizer.pdf",
+      "target_path": "Transformer从零基础到科研理解/第02讲/Transformer_02_Token_and_Tokenizer.pdf",
+      "size_bytes": 714406,
+      "sha256": "ad741068ec5969083a016af820f6ebe62f7dc1120d43e7fc7fe0d661595c4854"
+    },
+    {
+      "source_path": "Transformer_03_Embedding.pdf",
+      "target_path": "Transformer从零基础到科研理解/第03讲/Transformer_03_Embedding.pdf",
+      "size_bytes": 689775,
+      "sha256": "241d9bb1be0f08707dfdf522a30d27220df2d2345aa9b8d587b759a6dcb7c3e9"
+    },
+    {
+      "source_path": "Transformer_03_Embedding_Expanded.pdf",
+      "target_path": "Transformer从零基础到科研理解/第03讲/Transformer_03_Embedding_Expanded.pdf",
+      "size_bytes": 911347,
+      "sha256": "aac2d148cd8d060fcc7791c43a14e3dfcf777f440e3db77e09a42d3bd37bb1d8"
     }
   ],
   "last_incremental_update_utc": "2026-10-19",

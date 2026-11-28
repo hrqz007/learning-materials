@@ -1,19 +1,32 @@
 # 学习资料备份
 
-基础快照截止：2026-10-06 12:35:30（UTC）；最近增量更新：2026-10-19（UTC）。按课程和课次整理，共保留 1097 份原始文件、原文件名和文件内容，总计 533,550,757 字节。
+基础快照截止：2026-10-06 12:35:30（UTC）；最近增量更新：2026-11-28（UTC）。按课程和课次整理，共保留 1104 份原始文件、原文件名和文件内容，总计 539,197,345 字节。
 
 压缩包保留原样，未展开重复内容。不同文件名或版本的原件均保留；代码与图片按所属课程课次归档。备份过程未执行资料中的代码。
 
-这是本次整理的文件快照，不代表已启用持续自动同步，也不代表课程学习或实验已经完成。
+这是已备份文件的快照，不代表所有学习资料都已同步，也不代表课程学习或实验已经完成。
 
-本次完整扫描“学习”文件夹（截止 2026-10-19 13:56 UTC），新增 Agent Memory Systems 第19–32讲、知识卡和完整课程原始 ZIP，共43份原件，合计49,752,078字节。不同文件名的原件均保留，既有文件及 Git 历史保持不变。未确认用途的上传图片未公开。
+此前完整扫描“学习”文件夹（截止 2026-10-19 13:56 UTC），新增 Agent Memory Systems 第19–32讲、知识卡和完整课程原始 ZIP，共43份原件，合计49,752,078字节。不同文件名的原件均保留，既有文件及 Git 历史保持不变。未确认用途的上传图片未公开。
+
+
+## 2026-11-28 新增教程
+
+按原始字节备份。第 03 讲初版和扩展版均保留；内容完全相同的副本只保留一份。
+
+- [QKV_Transformer_Zero_to_Training.pdf](%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E9%9B%B6%E5%9F%BA%E7%A1%80%E8%AF%BE/%E7%AC%AC08%E8%AE%B2/QKV_Transformer_Zero_to_Training.pdf)
+- [Transformer_00_Course_Outline.pdf](Transformer%E4%BB%8E%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%88%B0%E7%A7%91%E7%A0%94%E7%90%86%E8%A7%A3/%E8%AF%BE%E7%A8%8B%E6%80%BB%E7%BA%B2/Transformer_00_Course_Outline.pdf)
+- [Transformer_01_What_Is_Transformer.pdf](Transformer%E4%BB%8E%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%88%B0%E7%A7%91%E7%A0%94%E7%90%86%E8%A7%A3/%E7%AC%AC01%E8%AE%B2/Transformer_01_What_Is_Transformer.pdf)
+- [Transformer_02_Supplement_Byte_BPE.pdf](Transformer%E4%BB%8E%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%88%B0%E7%A7%91%E7%A0%94%E7%90%86%E8%A7%A3/%E7%AC%AC02%E8%AE%B2/Transformer_02_Supplement_Byte_BPE.pdf)
+- [Transformer_02_Token_and_Tokenizer.pdf](Transformer%E4%BB%8E%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%88%B0%E7%A7%91%E7%A0%94%E7%90%86%E8%A7%A3/%E7%AC%AC02%E8%AE%B2/Transformer_02_Token_and_Tokenizer.pdf)
+- [Transformer_03_Embedding.pdf](Transformer%E4%BB%8E%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%88%B0%E7%A7%91%E7%A0%94%E7%90%86%E8%A7%A3/%E7%AC%AC03%E8%AE%B2/Transformer_03_Embedding.pdf)
+- [Transformer_03_Embedding_Expanded.pdf](Transformer%E4%BB%8E%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%88%B0%E7%A7%91%E7%A0%94%E7%90%86%E8%A7%A3/%E7%AC%AC03%E8%AE%B2/Transformer_03_Embedding_Expanded.pdf)
 
 ## 文件清单与核验
 
 - [文件清单.json](%E6%96%87%E4%BB%B6%E6%B8%85%E5%8D%95.json)：机器可读清单
 - [文件清单.csv](%E6%96%87%E4%BB%B6%E6%B8%85%E5%8D%95.csv)：便于表格查看的清单
 
-两份清单均记录 `source_path`（原文件名或相对路径）、`target_path`（仓库内相对路径）、`size_bytes`（原始字节数）和 `sha256`（文件内容的 SHA-256）。核验时，以仓库根目录为起点读取 `target_path`，检查字节数及 SHA-256 是否匹配。JSON 顶层的 `files` 包含全部 1097 条原始文件记录。
+两份清单均记录 `source_path`（原文件名或相对路径）、`target_path`（仓库内相对路径）、`size_bytes`（原始字节数）和 `sha256`（文件内容的 SHA-256）。核验时，以仓库根目录为起点读取 `target_path`，检查字节数及 SHA-256 是否匹配。JSON 顶层的 `files` 包含全部 1104 条原始文件记录。
 
 README 和两份清单不计入原始文件数。为传输临时重新打包的 ZIP 也不计入；课程自带的原始 ZIP 计入并保持原样。
 
